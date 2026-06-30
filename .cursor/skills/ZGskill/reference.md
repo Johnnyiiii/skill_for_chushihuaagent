@@ -6,6 +6,8 @@
 
 由 **总管** 创建与维护；工程师、导师 **只读**。
 
+> **Git**：与 `{folder}_process.md` 相同，**仅本地、不上传**。总管创建前须确保 `.gitignore` 含 `*_env.md` 与 `*_process.md`。
+
 ```markdown
 # {项目名} — 环境说明
 
@@ -176,6 +178,20 @@
 
 - 2026-06-28：建文档，完成板块 1
 ```
+
+---
+
+## .gitignore 片段
+
+总管创建 env/process 文档时，确保项目根 `.gitignore` 含：
+
+```gitignore
+# Agent 本地进度与环境（私有，不上传）
+*_process.md
+*_env.md
+```
+
+若文件曾被跟踪：`git rm --cached {folder}_env.md {folder}_process.md`
 
 ---
 

@@ -146,4 +146,5 @@ Copy-Item "$src\DSskill" "$dst\DSskill" -Recurse -Force
 
 - `docs/`、`0630_process.md` 等 **不会** 随 Skill 自动带走
 - Skill 是 **角色行为**；每个项目各自维护 `{folder}_process.md` 与 `{folder}_env.md`
+- 上述两文档 **默认加入 `.gitignore`**，不上传仓库（各开发者本地私有）
 - 本仓库的 `docs/VALIDATION.md` 仅作开发参考，不必复制到其它电脑
